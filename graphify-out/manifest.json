@@ -1,0 +1,68 @@
+{
+  "script.js": {
+    "mtime": 1797290806.616074,
+    "seen": 1797290984.281407,
+    "ast_hash": "e11b9cbd9cf44d472b63ff5a5b97d352",
+    "semantic_hash": "e11b9cbd9cf44d472b63ff5a5b97d352"
+  },
+  "styles.css": {
+    "mtime": 1797290806.6200743,
+    "seen": 1797290984.2814136,
+    "ast_hash": "8e2311f53401b7f24a753da8d2223a38",
+    "semantic_hash": "8e2311f53401b7f24a753da8d2223a38"
+  },
+  "README.md": {
+    "mtime": 1797290806.6050558,
+    "seen": 1797290984.281416,
+    "ast_hash": "d7e26bbb26921361644d1f94ae4feaea",
+    "semantic_hash": "d7e26bbb26921361644d1f94ae4feaea"
+  },
+  "index.html": {
+    "mtime": 1797290806.6080742,
+    "seen": 1797290984.2814171,
+    "ast_hash": "119332daa6e2583d761703b8b423927d",
+    "semantic_hash": "119332daa6e2583d761703b8b423927d"
+  },
+  "893.png": {
+    "mtime": 1797290806.6050558,
+    "seen": 1797290984.2814186,
+    "ast_hash": "1fc2880524cbc3ffae98f8f940eca0b9",
+    "semantic_hash": "1fc2880524cbc3ffae98f8f940eca0b9"
+  },
+  "Diuc\u00f3n.png": {
+    "mtime": 1797290806.6050558,
+    "seen": 1797290984.2814207,
+    "ast_hash": "6a88ddac4feb337df1fd5a1e7077c4e5",
+    "semantic_hash": "6a88ddac4feb337df1fd5a1e7077c4e5"
+  },
+  "ascii-art (1).png": {
+    "mtime": 1797290806.6080742,
+    "seen": 1797290984.281422,
+    "ast_hash": "f0ec0551611f110ea8e62e7260fc1828",
+    "semantic_hash": "f0ec0551611f110ea8e62e7260fc1828"
+  },
+  "libreta1.png": {
+    "mtime": 1797290806.6080742,
+    "seen": 1797290984.2814229,
+    "ast_hash": "c59fd3cd61e66b0d3c00ebc78a3ed19c",
+    "semantic_hash": "c59fd3cd61e66b0d3c00ebc78a3ed19c"
+  },
+  "libreta2.png": {
+    "mtime": 1797290806.6120741,
+    "seen": 1797290984.2814238,
+    "ast_hash": "7ed3a9c7467585f6cac637ca9d27d14a",
+    "semantic_hash": "7ed3a9c7467585f6cac637ca9d27d14a"
+  },
+  "pajarito.png": {
+    "mtime": 1797290806.616074,
+    "seen": 1797290984.281425,
+    "ast_hash": "06872bc4c7e99c1cbb789dcb99e9c364",
+    "semantic_hash": "06872bc4c7e99c1cbb789dcb99e9c364"
+  },
+  "poste.png": {
+    "mtime": 1797290806.616074,
+    "seen": 1797290984.281426,
+    "ast_hash": "634a60616b92c6745ec480012ddc4cbb",
+    "semantic_hash": "634a60616b92c6745ec480012ddc4cbb"
+  }
+}
